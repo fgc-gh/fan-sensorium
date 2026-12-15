@@ -1,12 +1,12 @@
 {
   "boundary": {
     "area_km2": 3.623,
-    "sha256": "557575724ed9b96bd8fd1f268f00a59ad0613c25a73c00c18bf0c4830a6b5444"
+    "sha256": "f3141b8ad4d1ec36319c1da2835908005916dd05484a120bc25d70687c277327"
   },
   "taxlots": {
     "count": 2919,
     "unique_ids": 2919,
-    "sha256": "ca51f41f838191d1c1f7b97f6a8ecf60c280aead37bd0d9cac37933421e97156"
+    "sha256": "8bb42f2e1580777a6a63179f11a014f6a12810f279379de93058abf55383896f"
   },
   "heat": {
     "summers": [
@@ -64,5 +64,5 @@
     "fan_green_share": 0.392,
     "sha256": "72812d0a3670a232a9a8b9456cd64a52b8af369ed6cddc95fe379fd2ea3ac1f4"
   },
-  "checked_utc": "2026-12-08T02:58Z"
+  "checked_utc": "2026-12-15T10:49Z"
 }
